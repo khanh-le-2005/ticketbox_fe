@@ -40,7 +40,7 @@ const Hero: React.FC = () => {
         const res: any = await getActiveBannersByMenu('homepage');
         const bannerList = res?.data || (Array.isArray(res) ? res : []);
 
-        console.log("✅ Dữ liệu Banner đã xử lý:", bannerList);
+        // console.log("✅ Dữ liệu Banner đã xử lý:", bannerList);
         setBanners(bannerList);
       } catch (error) {
         console.error('❌ Lỗi tải Banner:', error);

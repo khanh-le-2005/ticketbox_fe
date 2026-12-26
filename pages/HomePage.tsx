@@ -6,6 +6,8 @@ import Hero from "../components/Hero";
 import EventCard from "../components/EventCard";
 import EventSection from "../components/EventSection";
 import Footer from "../components/Footer";
+import AiAgent from "../components/AI_agent/ChatWidget";
+
 
 // Import API
 import showApi from "../api/showApi";
@@ -202,7 +204,7 @@ const HomePage: React.FC = () => {
         )}
       </main>
       <Footer />
-
+       <AiAgent />
       <FloatButton />
     </div>
   );

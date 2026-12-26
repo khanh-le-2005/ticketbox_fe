@@ -1,41 +1,38 @@
 import React from "react";
 import zaloLogo from "../assets/zalo.webp";
+
 const FloatButton: React.FC = () => {
   return (
     <>
-      {/* 👇 ZALO BUTTON 👇 */}
+      {/* 👇 ZALO BUTTON (Ở giữa) 👇 */}
       <a
         href="https://zalo.me/0929009999"
         target="_blank"
         rel="noopener noreferrer"
-        // Mobile: bottom-4 right-4 | Desktop: bottom-8 right-8
-        className="fixed bottom-4 right-4 md:bottom-10 md:right-8 z-50 group"
+        // Mobile: cách đáy 72px | Desktop: cách đáy 112px (bottom-28)
+        className="fixed bottom-[72px] right-4 md:bottom-28 md:right-8 z-50 group"
         title="Chat Zalo ngay"
       >
-        {/* Mobile: w-10 h-10 (40px) | Desktop: w-14 h-14 (56px) */}
         <div className="relative flex items-center justify-center w-10 h-10 md:w-14 md:h-14 bg-blue-600 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 ring-2 md:ring-4 ring-white">
           <span className="absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75 animate-ping"></span>
           <img
             src={zaloLogo}
             alt="Zalo"
-            // Mobile: w-5 h-5 | Desktop: w-8 h-8
             className="w-5 h-5 md:w-8 md:h-8 object-contain relative z-10"
           />
-          {/* Tooltip (chỉ hiện trên desktop để đỡ rối mobile) */}
           <span className="hidden md:block absolute right-full mr-3 bg-gray-800 text-white text-xs px-2 py-1 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
             Tư vấn ngay
           </span>
         </div>
       </a>
 
-      {/* 👇 PHONE BUTTON 👇 */}
+      {/* 👇 PHONE BUTTON (Trên cùng) 👇 */}
       <a
         href="tel:0929009999"
-        // Mobile: bottom-16 (cách nút Zalo 1 đoạn vừa đủ) | Desktop: bottom-28
-        className="fixed bottom-20 right-4 md:bottom-28 md:right-8 z-50 group"
+        // Mobile: cách đáy 128px (bottom-32) | Desktop: cách đáy 184px
+        className="fixed bottom-32 right-4 md:bottom-[184px] md:right-8 z-50 group"
         title="Gọi ngay"
       >
-        {/* Mobile: w-10 h-10 | Desktop: w-14 h-14 */}
         <div className="relative flex items-center justify-center w-10 h-10 md:w-14 md:h-14 bg-green-500 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 ring-2 md:ring-4 ring-white">
           <span className="absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75 animate-ping"></span>
           <svg
@@ -44,7 +41,6 @@ const FloatButton: React.FC = () => {
             viewBox="0 0 24 24"
             strokeWidth={2}
             stroke="currentColor"
-            // Mobile: w-5 h-5 | Desktop: w-7 h-7
             className="w-5 h-5 md:w-7 md:h-7 text-white relative z-10 animate-bounce-slow"
           >
             <path

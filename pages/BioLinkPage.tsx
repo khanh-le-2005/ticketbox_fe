@@ -11,6 +11,11 @@ import {
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import FloatButton from '@/components/FloatButton';
+import facebook from "../assets/facebook.png";
+import youtube from "../assets/youtube.png";
+import instagram from "../assets/instagram.png";
+import social_media from "../assets/social-media.png";
+import threads from "../assets/threads.png";
 
 // Định nghĩa kiểu dữ liệu cho mỗi nút liên kết
 interface LinkItem {
@@ -46,8 +51,8 @@ const BioLinkPage: React.FC = () => {
         },
         {
             id: 2,
-            icon: Facebook,
-            type: 'icon',
+            icon: facebook,
+            type: 'image',
             title: 'Facebook Show',
             subtitle: 'Mơ Màng Show Tam Đảo',
             url: 'https://www.facebook.com/momangshowtamdao',
@@ -55,8 +60,8 @@ const BioLinkPage: React.FC = () => {
         },
         {
             id: 3,
-            icon: Facebook,
-            type: 'icon',
+            icon: facebook,
+            type: 'image',
             title: 'Facebook House',
             subtitle: 'Mơ Màng House Tam Đảo',
             url: 'https://www.facebook.com/momanghousetamdao',
@@ -64,8 +69,8 @@ const BioLinkPage: React.FC = () => {
         },
         {
             id: 4,
-            icon: Music,
-            type: 'icon',
+            icon: social_media,
+            type: 'image',
             title: 'TikTok Show',
             subtitle: '@momangshow',
             url: 'https://www.tiktok.com/@momangshow',
@@ -73,17 +78,35 @@ const BioLinkPage: React.FC = () => {
         },
         {
             id: 5,
-            icon: Music,
-            type: 'icon',
+            icon: social_media,
+            type: 'image',
             title: 'TikTok House',
             subtitle: '@momanghousetamdao',
             url: 'https://www.tiktok.com/@momanghousetamdao',
             color: '#000000'
         },
         {
+            id: 12,
+            icon: facebook,
+            type: 'image',
+            title: 'Fanpage Tiệm Nướng Mơ Màng',
+            subtitle: 'Đồ nướng ở Mơ Màng ,Tam Đảo ngon và độc lạ',
+            url: 'https://www.facebook.com/share/1D23vt8tzP/?mibextid=wwXIfr',
+            color: '#1877F2'
+        },
+        {
+            id: 11,
+            icon: social_media,
+            type: 'image',
+            title: 'TikTok Tiệm Nướng Mơ Màng',
+            subtitle: 'Đồ nướng ở Mơ Màng ,Tam Đảo ngon và độc lạ',
+            url: 'https://www.tiktok.com/@tiemnuongmomang',
+            color: '#000000'
+        },
+        {
             id: 6,
-            icon: Youtube,
-            type: 'icon',
+            icon: youtube,
+            type: 'image',
             title: 'Youtube',
             subtitle: '@momangshow',
             url: 'https://www.youtube.com/@momangshow',
@@ -91,8 +114,8 @@ const BioLinkPage: React.FC = () => {
         },
         {
             id: 7,
-            icon: Instagram,
-            type: 'icon',
+            icon: instagram,
+            type: 'image',
             title: 'Instagram',
             subtitle: '@momangtamdao',
             url: 'https://www.instagram.com/momangtamdao/',
@@ -100,8 +123,8 @@ const BioLinkPage: React.FC = () => {
         },
         {
             id: 8,
-            icon: AtSign,
-            type: 'icon',
+            icon: threads,
+            type: 'image',
             title: 'Threads',
             subtitle: '@momangtamdao',
             url: 'https://www.threads.com/@momangtamdao',
@@ -123,8 +146,8 @@ const BioLinkPage: React.FC = () => {
                             className="w-full h-full object-contain rounded-full bg-slate-50"
                         />
                     </div>
-                    <h1 className="text-2xl font-bold text-gray-800 tracking-tight">Mơ Màng Show</h1>
-                    <p className="text-gray-600 mt-2 max-w-xs text-sm font-medium">✨ Giai điệu bồng bềnh, tìm MƠ MÀNG SHOW</p>
+                    <h1 className="text-2xl font-bold text-gray-800 tracking-tight">Mơ Màng Show & House</h1>
+                    <p className="text-gray-600 mt-2 max-w-xs text-sm font-medium">✨Tận Hưởng Trọn Vẹn Kỳ Nghỉ Lãng Mạn Giữa Biển Mây Tam Đảo ⛅</p>
                 </div>
 
 

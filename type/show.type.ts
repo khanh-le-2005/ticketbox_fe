@@ -101,6 +101,7 @@ export interface IShowSearchParams {
   startDate?: string;
   endDate?: string;
   size?: number;
+  status: string
 }
 
 export interface IShowListResponse {
